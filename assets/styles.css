@@ -1,0 +1,32 @@
+nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.lesson {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  color: #1e293b;
+  font: 1rem/1.65 system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+.lesson h1,
+.lesson h2 {
+  line-height: 1.2;
+}
+
+.lesson section {
+  margin-top: 2rem;
+}
+
+.lesson a {
+  color: #2448a6;
+}
+
+.lesson [lang="hi"] {
+  font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", sans-serif;
+}
