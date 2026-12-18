@@ -3,7 +3,7 @@ const practiceRoman = document.querySelector("#practice-roman");
 const practiceAnswer = document.querySelector("#practice-answer");
 const practiceNext = document.querySelector("#practice-next");
 const practiceSigns = [
-  ["ँ", "chandrabindu"], ["ं", "anusvara"], ["ः", "visarga"], ["।", "danda"]
+  ["ँ", "chandrabindu"], ["ं", "anusvara"], ["ः", "visarga"]
 ];
 let currentSign;
 
