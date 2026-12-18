@@ -1,3 +1,4 @@
+/* Base box sizing and shared site colors, fonts, and page defaults. */
 * {
   box-sizing: border-box;
 }
@@ -10,12 +11,14 @@ body {
   font-family: Arial, sans-serif;
 }
 
-[lang="ne"] {
+[lang="ne"],
+[lang="hi"] {
   font-family: "Tiro Devanagari Hindi", "Noto Sans Devanagari", "Nirmala UI", Mangal, sans-serif;
   font-style: normal;
   font-weight: 400;
 }
 
+/* Shared header and navigation links. */
 .site-header {
   display: flex;
   align-items: center;
@@ -45,6 +48,7 @@ nav a.active {
   font-weight: 700;
 }
 
+/* Center page content and keep the Devanagari pages closer to the header. */
 .page-content {
   width: min(100% - 2.5rem, 48rem);
   margin: 4rem auto;
@@ -63,7 +67,7 @@ nav a.active {
   font-size: clamp(1.75rem, 4.5vw, 2.25rem);
 }
 
-
+/* Layout and typography for lesson content. */
 .lesson-label {
   margin-bottom: 0.5rem;
   color: #596273;
@@ -109,6 +113,7 @@ nav a.active {
   color: #596273;
 }
 
+/* Vocabulary lists use a flexible two-column definition layout. */
 .vocabulary-section {
   margin-top: 2rem;
 }
@@ -137,6 +142,7 @@ nav a.active {
   color: #596273;
 }
 
+/* Plain Devanagari tables show one character and its Roman reading per cell. */
 .script-table {
   border-spacing: 0.35rem;
 }
@@ -158,6 +164,7 @@ nav a.active {
   display: none;
 }
 
+/* Practice links and the centered flashcard prompt. */
 .practice-button {
   display: inline-block;
   padding: 0.4rem 0.7rem;

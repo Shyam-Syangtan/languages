@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Hindi Vowels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <!-- Shared navigation links to Home and Languages. -->
+  <header class="site-header">
+    <nav aria-label="Main navigation">
+      <a href="../../index.html">Home</a>
+      <a href="../../languages.html">Languages</a>
+    </nav>
+  </header>
+  <!-- Main content for this page starts here. -->
+  <main class="page-content script-page">
+    <h1 class="script-heading">Practice vowels</h1>
+    <p>Read the letter aloud, then reveal its Roman form.</p>
+    <!-- The prompt stays centered while its answer is revealed beside it. -->
+    <div class="practice-card">
+      <p class="practice-character" aria-live="polite"><span id="practice-vowel" lang="hi"></span><small id="practice-roman" class="practice-roman is-hidden" lang="en" aria-hidden="true"></small></p>
+    </div>
+    <button type="button" id="practice-answer">Show answer</button>
+    <button type="button" id="practice-next">Next</button>
+    <p><a href="devanagari.html">Back to Devanagari Script</a></p>
+  </main>
+  <!-- This script adds the page-specific interactions. -->
+  <script src="../../assets/js/hindi-devanagari-practice.js"></script>
+</body>
+</html>

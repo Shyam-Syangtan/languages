@@ -1,7 +1,9 @@
+// Practice page logic: choose a prompt, hide its answer, and reveal it on request.
 const practiceConsonant = document.querySelector("#practice-consonant");
 const practiceRoman = document.querySelector("#practice-roman");
 const practiceAnswer = document.querySelector("#practice-answer");
 const practiceNext = document.querySelector("#practice-next");
+// Each pair stores a Devanagari character or sign and its Roman reading.
 const practiceConsonants = [
   ["क", "ka"], ["ख", "kha"], ["ग", "ga"], ["घ", "gha"], ["ङ", "nga"],
   ["च", "cha"], ["छ", "chha"], ["ज", "ja"], ["झ", "jha"], ["ञ", "nya"],
@@ -14,6 +16,7 @@ const practiceConsonants = [
 ];
 let currentConsonant;
 
+// Choose a random prompt and reset the answer controls for the next turn.
 function choosePracticeConsonant() {
   currentConsonant = practiceConsonants[Math.floor(Math.random() * practiceConsonants.length)];
   practiceConsonant.textContent = currentConsonant[0];
@@ -24,6 +27,7 @@ function choosePracticeConsonant() {
   practiceAnswer.setAttribute("aria-pressed", "false");
 }
 
+// Reveal or hide the Roman reading when the learner presses the answer button.
 practiceAnswer.addEventListener("click", () => {
   const revealing = practiceAnswer.getAttribute("aria-pressed") !== "true";
   practiceAnswer.setAttribute("aria-pressed", String(revealing));
@@ -32,6 +36,8 @@ practiceAnswer.addEventListener("click", () => {
   practiceRoman.setAttribute("aria-hidden", String(!revealing));
 });
 
+// The Next button selects another random prompt.
 practiceNext.addEventListener("click", choosePracticeConsonant);
 
+// Show the first prompt as soon as the page opens.
 choosePracticeConsonant();
