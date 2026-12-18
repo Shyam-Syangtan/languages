@@ -1,0 +1,37 @@
+const practiceConsonant = document.querySelector("#practice-consonant");
+const practiceRoman = document.querySelector("#practice-roman");
+const practiceAnswer = document.querySelector("#practice-answer");
+const practiceNext = document.querySelector("#practice-next");
+const practiceConsonants = [
+  ["क", "ka"], ["ख", "kha"], ["ग", "ga"], ["घ", "gha"], ["ङ", "nga"],
+  ["च", "cha"], ["छ", "chha"], ["ज", "ja"], ["झ", "jha"], ["ञ", "nya"],
+  ["ट", "ṭa"], ["ठ", "ṭha"], ["ड", "ḍa"], ["ढ", "ḍha"], ["ण", "ṇa"],
+  ["त", "ta"], ["थ", "tha"], ["द", "da"], ["ध", "dha"], ["न", "na"],
+  ["प", "pa"], ["फ", "pha"], ["ब", "ba"], ["भ", "bha"], ["म", "ma"],
+  ["य", "ya"], ["र", "ra"], ["ल", "la"], ["व", "va"],
+  ["श", "sha"], ["ष", "ṣha"], ["स", "sa"], ["ह", "ha"],
+  ["क्ष", "ksha"], ["त्र", "tra"], ["ज्ञ", "gya"], ["श्र", "shra"]
+];
+let currentConsonant;
+
+function choosePracticeConsonant() {
+  currentConsonant = practiceConsonants[Math.floor(Math.random() * practiceConsonants.length)];
+  practiceConsonant.textContent = currentConsonant[0];
+  practiceRoman.textContent = currentConsonant[1];
+  practiceRoman.classList.add("is-hidden");
+  practiceRoman.setAttribute("aria-hidden", "true");
+  practiceAnswer.textContent = "Show answer";
+  practiceAnswer.setAttribute("aria-pressed", "false");
+}
+
+practiceAnswer.addEventListener("click", () => {
+  const revealing = practiceAnswer.getAttribute("aria-pressed") !== "true";
+  practiceAnswer.setAttribute("aria-pressed", String(revealing));
+  practiceAnswer.textContent = revealing ? "Hide answer" : "Show answer";
+  practiceRoman.classList.toggle("is-hidden", !revealing);
+  practiceRoman.setAttribute("aria-hidden", String(!revealing));
+});
+
+practiceNext.addEventListener("click", choosePracticeConsonant);
+
+choosePracticeConsonant();

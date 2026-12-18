@@ -10,6 +10,12 @@ body {
   font-family: Arial, sans-serif;
 }
 
+[lang="ne"] {
+  font-family: "Tiro Devanagari Hindi", "Noto Sans Devanagari", "Nirmala UI", Mangal, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+}
+
 .site-header {
   display: flex;
   align-items: center;
@@ -150,4 +156,44 @@ nav a.active {
 
 #script-charts.hide-roman .script-table small {
   display: none;
+}
+
+.practice-button {
+  display: inline-block;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid #596273;
+  border-radius: 0.25rem;
+  color: #1d2939;
+  text-decoration: none;
+}
+
+.practice-character {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 0;
+  font-size: 3.5rem;
+}
+
+.practice-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 24rem);
+  min-height: 16rem;
+  margin: 1.5rem 0;
+  padding: 2rem;
+  border: 1px solid #e2ded7;
+  background: #fff;
+}
+
+.practice-roman {
+  margin: 0;
+  color: #596273;
+  font-size: 1.75rem;
+}
+
+.practice-roman.is-hidden {
+  visibility: hidden;
 }
