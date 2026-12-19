@@ -7,7 +7,7 @@ const practiceNext = document.querySelector("#practice-next");
 const practiceVowels = [
   ["अ", "a"], ["आ", "aa"], ["इ", "i"], ["ई", "ii"], ["उ", "u"], ["ऊ", "uu"],
   ["ऋ", "ri"], ["ए", "e"], ["ऐ", "ai"], ["ओ", "o"], ["औ", "au"],
-  ["अं", "am"], ["अँ", "an"]
+  ["अं", "ang"], ["अः", "aha"]
 ];
 let currentVowel;
 
