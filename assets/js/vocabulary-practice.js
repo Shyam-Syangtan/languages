@@ -23,7 +23,7 @@ const vocabulary = {
       ["किताब", "kitab", "book"], ["साथी", "sathi", "friend"], ["समय", "samaya", "time"], ["काम", "kaam", "work"], ["विद्यालय", "vidyalaya", "school"],
     ],
     adjectives: [
-      ["राम्रो", "ramro", "good"], ["नराम्रो", "narāmro", "bad"], ["ठूलो", "thulo", "big"], ["सानो", "sano", "small"], ["नयाँ", "naya", "new"],
+      ["राम्रो", "ramro", "good"], ["नराम्रो", "naramro", "bad"], ["ठूलो", "thulo", "big"], ["सानो", "sano", "small"], ["नयाँ", "naya", "new"],
       ["पुरानो", "purano", "old"], ["तातो", "tato", "hot"], ["चिसो", "chiso", "cold"], ["खुसी", "khusi", "happy"], ["छिटो", "chhito", "fast"],
     ],
   },

@@ -7,11 +7,11 @@ const practiceNext = document.querySelector("#practice-next");
 const practiceConsonants = [
   ["क", "ka"], ["ख", "kha"], ["ग", "ga"], ["घ", "gha"], ["ङ", "nga"],
   ["च", "cha"], ["छ", "chha"], ["ज", "ja"], ["झ", "jha"], ["ञ", "nya"],
-  ["ट", "ṭa"], ["ठ", "ṭha"], ["ड", "ḍa"], ["ढ", "ḍha"], ["ण", "ṇa"],
+  ["ट", "ta"], ["ठ", "tha"], ["ड", "da"], ["ढ", "dha"], ["ण", "na"],
   ["त", "ta"], ["थ", "tha"], ["द", "da"], ["ध", "dha"], ["न", "na"],
   ["प", "pa"], ["फ", "pha"], ["ब", "ba"], ["भ", "bha"], ["म", "ma"],
   ["य", "ya"], ["र", "ra"], ["ल", "la"], ["व", "va"],
-  ["श", "sha"], ["ष", "ṣha"], ["स", "sa"], ["ह", "ha"],
+  ["श", "sha"], ["ष", "sha"], ["स", "sa"], ["ह", "ha"],
   ["क्ष", "ksha"], ["त्र", "tra"], ["ज्ञ", "gya"], ["श्र", "shra"]
 ];
 let currentConsonant;

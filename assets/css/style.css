@@ -53,6 +53,18 @@ nav a.active {
   font-weight: 700;
 }
 
+.back-link {
+  display: inline-block;
+  margin-bottom: 0.25rem;
+  color: #596273;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #1d2939;
+  text-decoration: underline;
+}
+
 /* Center page content and keep the Devanagari pages closer to the header. */
 .page-content {
   width: min(100% - 2.5rem, 48rem);
@@ -70,6 +82,10 @@ nav a.active {
 
 .page-content h1.script-heading {
   font-size: clamp(1.75rem, 4.5vw, 2.25rem);
+}
+
+.page-content h1.lesson-heading {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
 }
 
 /* Layout and typography for lesson content. */
@@ -111,7 +127,8 @@ nav a.active {
 }
 
 .dialogue p {
-  margin: 0.75rem 0;
+  margin: 1.5rem 0;
+  line-height: 1.7;
 }
 
 .dialogue span {
