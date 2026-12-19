@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>English Vocabulary</title>
-  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=12">
 </head>
 <body>
   <!-- Shared navigation links to Home and Languages. -->
@@ -17,56 +17,40 @@
   <!-- Main content for this page starts here. -->
   <main class="page-content">
     <h1>Vocabulary</h1>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>Home</h2>
-      <dl class="vocabulary-list">
-        <div><dt>house</dt><dd>a building where people live</dd></div>
-        <div><dt>room</dt><dd>a space inside a building</dd></div>
-        <div><dt>door</dt><dd>an entry that opens and closes</dd></div>
-        <div><dt>window</dt><dd>an opening that lets in light and air</dd></div>
-      </dl>
-    </section>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>Kitchen</h2>
-      <dl class="vocabulary-list">
-        <div><dt>kitchen</dt><dd>a room where food is prepared</dd></div>
-        <div><dt>food</dt><dd>what people eat</dd></div>
-        <div><dt>water</dt><dd>a clear liquid people drink</dd></div>
-        <div><dt>spoon</dt><dd>a utensil used for eating or serving</dd></div>
-      </dl>
-    </section>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>Street</h2>
-      <dl class="vocabulary-list">
-        <div><dt>street</dt><dd>a public road in a town or city</dd></div>
-        <div><dt>road</dt><dd>a way for people and vehicles to travel</dd></div>
-        <div><dt>shop</dt><dd>a place where things are sold</dd></div>
-        <div><dt>vehicle</dt><dd>a machine used for transport</dd></div>
-      </dl>
-    </section>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>School</h2>
-      <dl class="vocabulary-list">
-        <div><dt>school</dt><dd>a place where students learn</dd></div>
-        <div><dt>book</dt><dd>pages with writing or pictures</dd></div>
-        <div><dt>pen</dt><dd>a tool used for writing with ink</dd></div>
-        <div><dt>teacher</dt><dd>a person who helps students learn</dd></div>
-      </dl>
-    </section>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>Family</h2>
-      <dl class="vocabulary-list">
-        <div><dt>family</dt><dd>a group of related people</dd></div>
-        <div><dt>mother</dt><dd>a female parent</dd></div>
-        <div><dt>father</dt><dd>a male parent</dd></div>
-        <div><dt>brother</dt><dd>a male sibling</dd></div>
-      </dl>
-    </section>
+      <section class="vocabulary-section">
+        <h2>Common 10 verbs</h2>
+        <dl class="vocabulary-list">
+          <div><dt>do</dt><dd>to perform an action</dd></div><div><dt>be</dt><dd>to exist or have a particular state</dd></div>
+          <div><dt>go</dt><dd>to move from one place to another</dd></div><div><dt>come</dt><dd>to move toward a person or place</dd></div>
+          <div><dt>eat</dt><dd>to take food</dd></div><div><dt>drink</dt><dd>to take a liquid</dd></div>
+          <div><dt>speak</dt><dd>to say words</dd></div><div><dt>see</dt><dd>to notice with your eyes</dd></div>
+          <div><dt>read</dt><dd>to understand written words</dd></div><div><dt>write</dt><dd>to form words with letters</dd></div>
+        </dl>
+        <p><a class="practice-button" href="#vocabulary-practice" data-practice-set="0">Practice verbs</a></p>
+      </section>
+      <section class="vocabulary-section"><h2>Common 10 nouns</h2><dl class="vocabulary-list">
+        <div><dt>person</dt><dd>a human being</dd></div><div><dt>house</dt><dd>a building where people live</dd></div>
+        <div><dt>water</dt><dd>a clear liquid</dd></div><div><dt>food</dt><dd>things people eat</dd></div>
+        <div><dt>day</dt><dd>a period of 24 hours</dd></div><div><dt>book</dt><dd>written or printed pages</dd></div>
+        <div><dt>friend</dt><dd>a person you like and know well</dd></div><div><dt>time</dt><dd>what clocks measure</dd></div>
+        <div><dt>work</dt><dd>a job or task</dd></div><div><dt>school</dt><dd>a place for learning</dd></div>
+      </dl><p><a class="practice-button" href="#vocabulary-practice" data-practice-set="1">Practice nouns</a></p></section>
+      <section class="vocabulary-section"><h2>Common 10 adjectives</h2><dl class="vocabulary-list">
+        <div><dt>good</dt><dd>of a positive quality</dd></div><div><dt>bad</dt><dd>of a poor quality</dd></div>
+        <div><dt>big</dt><dd>large in size</dd></div><div><dt>small</dt><dd>little in size</dd></div>
+        <div><dt>new</dt><dd>recently made or found</dd></div><div><dt>old</dt><dd>having existed for a long time</dd></div>
+        <div><dt>hot</dt><dd>having a high temperature</dd></div><div><dt>cold</dt><dd>having a low temperature</dd></div>
+        <div><dt>happy</dt><dd>feeling pleasure</dd></div><div><dt>fast</dt><dd>moving quickly</dd></div>
+      </dl><p><a class="practice-button" href="#vocabulary-practice" data-practice-set="2">Practice adjectives</a></p></section>
+      <p><a class="practice-button" href="#vocabulary-practice" data-practice-set="all">Practice all vocabulary</a></p>
+      <section class="vocabulary-section" id="vocabulary-practice" hidden>
+        <h2>Vocabulary flashcards</h2>
+        <p>Read the word, then reveal its meaning.</p>
+        <div class="practice-card large-flashcard"><div class="flashcard-content"><p class="practice-character" aria-live="polite"><span id="vocabulary-prompt"></span></p><p id="vocabulary-answer" class="practice-roman is-hidden" aria-live="polite" aria-hidden="true"></p></div></div>
+        <button type="button" id="vocabulary-show-answer">Show answer</button>
+        <button type="button" id="vocabulary-next">Next</button>
+      </section>
   </main>
+  <script src="../../assets/js/vocabulary-practice.js"></script>
 </body>
 </html>

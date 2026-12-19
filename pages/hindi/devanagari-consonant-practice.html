@@ -6,8 +6,8 @@
   <title>Practice Hindi Consonants</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=12">
 </head>
 <body>
   <!-- Shared navigation links to Home and Languages. -->
@@ -21,9 +21,8 @@
   <main class="page-content script-page">
     <h1 class="script-heading">Practice consonants</h1>
     <p>Read the letter aloud, then reveal its Roman form.</p>
-    <!-- The prompt stays centered while its answer is revealed beside it. -->
-    <div class="practice-card">
-      <p class="practice-character" aria-live="polite"><span id="practice-consonant" lang="hi"></span><small id="practice-roman" class="practice-roman is-hidden" lang="en" aria-hidden="true"></small></p>
+    <div class="practice-card letter-flashcard">
+      <div class="flashcard-content"><p class="practice-character" aria-live="polite"><span id="practice-consonant" lang="hi"></span></p><p id="practice-roman" class="practice-roman is-hidden" lang="en" aria-hidden="true"></p></div>
     </div>
     <button type="button" id="practice-answer">Show answer</button>
     <button type="button" id="practice-next">Next</button>

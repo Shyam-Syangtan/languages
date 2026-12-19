@@ -4,7 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hindi Vocabulary</title>
-  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=12">
 </head>
 <body>
   <!-- Shared navigation links to Home and Languages. -->
@@ -15,58 +18,38 @@
     </nav>
   </header>
   <!-- Main content for this page starts here. -->
-  <main class="page-content">
-    <h1>Vocabulary</h1>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>Home</h2>
-      <dl class="vocabulary-list">
-        <div><dt lang="hi">घर</dt><dd>ghar: house</dd></div>
-        <div><dt lang="hi">कमरा</dt><dd>kamra: room</dd></div>
-        <div><dt lang="hi">दरवाज़ा</dt><dd>darvaaza: door</dd></div>
-        <div><dt lang="hi">खिड़की</dt><dd>khidki: window</dd></div>
-      </dl>
-    </section>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>Kitchen</h2>
-      <dl class="vocabulary-list">
-        <div><dt lang="hi">रसोई</dt><dd>rasoi: kitchen</dd></div>
-        <div><dt lang="hi">खाना</dt><dd>khaana: food</dd></div>
-        <div><dt lang="hi">पानी</dt><dd>paani: water</dd></div>
-        <div><dt lang="hi">चम्मच</dt><dd>chammach: spoon</dd></div>
-      </dl>
-    </section>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>Street</h2>
-      <dl class="vocabulary-list">
-        <div><dt lang="hi">सड़क</dt><dd>sadak: street / road</dd></div>
-        <div><dt lang="hi">रास्ता</dt><dd>raasta: way / route</dd></div>
-        <div><dt lang="hi">दुकान</dt><dd>dukaan: shop</dd></div>
-        <div><dt lang="hi">गाड़ी</dt><dd>gaadi: vehicle</dd></div>
-      </dl>
-    </section>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>School</h2>
-      <dl class="vocabulary-list">
-        <div><dt lang="hi">विद्यालय</dt><dd>vidyaalay: school</dd></div>
-        <div><dt lang="hi">किताब</dt><dd>kitaab: book</dd></div>
-        <div><dt lang="hi">कलम</dt><dd>kalam: pen</dd></div>
-        <div><dt lang="hi">शिक्षक</dt><dd>shikshak: teacher</dd></div>
-      </dl>
-    </section>
-    <!-- A topic section groups its heading with the related chart or vocabulary. -->
-    <section class="vocabulary-section">
-      <h2>Family</h2>
-      <dl class="vocabulary-list">
-        <div><dt lang="hi">परिवार</dt><dd>parivaar: family</dd></div>
-        <div><dt lang="hi">माँ</dt><dd>maa: mother</dd></div>
-        <div><dt lang="hi">पिता</dt><dd>pita: father</dd></div>
-        <div><dt lang="hi">भाई</dt><dd>bhaai: brother</dd></div>
-      </dl>
-    </section>
+  <main class="page-content script-page">
+    <h1 class="script-heading">Vocabulary</h1>
+    <button type="button" id="roman-toggle" aria-controls="vocabulary-sections" aria-pressed="true">Hide Roman</button>
+    <div id="vocabulary-sections">
+      <section class="vocabulary-section">
+        <h2>Common 10 verbs</h2>
+        <dl class="vocabulary-list">
+          <div><dt lang="hi">करना</dt><dd><span class="roman">karna</span><span class="meaning">to do</span></dd></div><div><dt lang="hi">होना</dt><dd><span class="roman">hona</span><span class="meaning">to be</span></dd></div>
+          <div><dt lang="hi">जाना</dt><dd><span class="roman">jaana</span><span class="meaning">to go</span></dd></div><div><dt lang="hi">आना</dt><dd><span class="roman">aana</span><span class="meaning">to come</span></dd></div>
+          <div><dt lang="hi">खाना</dt><dd><span class="roman">khaana</span><span class="meaning">to eat</span></dd></div><div><dt lang="hi">पीना</dt><dd><span class="roman">peena</span><span class="meaning">to drink</span></dd></div>
+          <div><dt lang="hi">बोलना</dt><dd><span class="roman">bolna</span><span class="meaning">to speak</span></dd></div><div><dt lang="hi">देखना</dt><dd><span class="roman">dekhna</span><span class="meaning">to see / watch</span></dd></div>
+          <div><dt lang="hi">पढ़ना</dt><dd><span class="roman">padhna</span><span class="meaning">to read / study</span></dd></div><div><dt lang="hi">लिखना</dt><dd><span class="roman">likhna</span><span class="meaning">to write</span></dd></div>
+        </dl>
+        <p><a class="practice-button" href="vocabulary-practice.html?set=verbs">Practice verbs</a></p>
+      </section>
+      <section class="vocabulary-section"><h2>Common 10 nouns</h2><dl class="vocabulary-list">
+        <div><dt lang="hi">व्यक्ति</dt><dd><span class="roman">vyakti</span><span class="meaning">person</span></dd></div><div><dt lang="hi">घर</dt><dd><span class="roman">ghar</span><span class="meaning">house</span></dd></div>
+        <div><dt lang="hi">पानी</dt><dd><span class="roman">paani</span><span class="meaning">water</span></dd></div><div><dt lang="hi">खाना</dt><dd><span class="roman">khaana</span><span class="meaning">food</span></dd></div>
+        <div><dt lang="hi">दिन</dt><dd><span class="roman">din</span><span class="meaning">day</span></dd></div><div><dt lang="hi">किताब</dt><dd><span class="roman">kitaab</span><span class="meaning">book</span></dd></div>
+        <div><dt lang="hi">दोस्त</dt><dd><span class="roman">dost</span><span class="meaning">friend</span></dd></div><div><dt lang="hi">समय</dt><dd><span class="roman">samay</span><span class="meaning">time</span></dd></div>
+        <div><dt lang="hi">काम</dt><dd><span class="roman">kaam</span><span class="meaning">work</span></dd></div><div><dt lang="hi">स्कूल</dt><dd><span class="roman">skool</span><span class="meaning">school</span></dd></div>
+      </dl><p><a class="practice-button" href="vocabulary-practice.html?set=nouns">Practice nouns</a></p></section>
+      <section class="vocabulary-section"><h2>Common 10 adjectives</h2><dl class="vocabulary-list">
+        <div><dt lang="hi">अच्छा</dt><dd><span class="roman">achchha</span><span class="meaning">good</span></dd></div><div><dt lang="hi">बुरा</dt><dd><span class="roman">bura</span><span class="meaning">bad</span></dd></div>
+        <div><dt lang="hi">बड़ा</dt><dd><span class="roman">bada</span><span class="meaning">big</span></dd></div><div><dt lang="hi">छोटा</dt><dd><span class="roman">chhota</span><span class="meaning">small</span></dd></div>
+        <div><dt lang="hi">नया</dt><dd><span class="roman">naya</span><span class="meaning">new</span></dd></div><div><dt lang="hi">पुराना</dt><dd><span class="roman">puraana</span><span class="meaning">old</span></dd></div>
+        <div><dt lang="hi">गरम</dt><dd><span class="roman">garam</span><span class="meaning">hot</span></dd></div><div><dt lang="hi">ठंडा</dt><dd><span class="roman">thanda</span><span class="meaning">cold</span></dd></div>
+        <div><dt lang="hi">खुश</dt><dd><span class="roman">khush</span><span class="meaning">happy</span></dd></div><div><dt lang="hi">तेज़</dt><dd><span class="roman">tez</span><span class="meaning">fast</span></dd></div>
+      </dl><p><a class="practice-button" href="vocabulary-practice.html?set=adjectives">Practice adjectives</a></p></section>
+    </div>
+      <p><a class="practice-button" href="vocabulary-practice.html?set=all">Practice all vocabulary</a></p>
   </main>
+  <script src="../../assets/js/vocabulary-practice.js"></script>
 </body>
 </html>
