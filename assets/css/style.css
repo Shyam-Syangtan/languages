@@ -205,6 +205,37 @@ nav a.active {
   margin-top: 0.15rem;
 }
 
+.multiple-choice-list fieldset {
+  margin: 1rem 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid #e2ded7;
+  background: #fff;
+}
+
+.multiple-choice-list legend {
+  padding: 0 0.35rem;
+  font-weight: 600;
+}
+
+.multiple-choice-list label {
+  display: block;
+  margin: 0.55rem 0;
+}
+
+.multiple-choice-list button {
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+}
+
+.question-feedback.is-correct {
+  color: #146c43;
+}
+
+.question-feedback.is-incorrect {
+  color: #9b2c2c;
+}
+
 .phrase-list > div {
   margin: 1rem 0;
 }
