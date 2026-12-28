@@ -11,7 +11,7 @@ romanToggle.addEventListener("click", () => {
 
 quiz.addEventListener("submit", (event) => {
   event.preventDefault();
-  const questions = [...quiz.querySelectorAll("fieldset")];
+  const questions = [...quiz.querySelectorAll(".multiple-choice-question")];
   let score = 0;
 
   questions.forEach((question) => {
