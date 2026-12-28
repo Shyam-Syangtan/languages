@@ -2,6 +2,15 @@ const quiz = document.querySelector("#simple-present-quiz");
 const quizResult = document.querySelector("#quiz-result");
 const romanToggle = document.querySelector("#roman-toggle");
 
+quiz.querySelectorAll(".multiple-choice-question").forEach((question) => {
+  const labels = [...question.querySelectorAll("label")];
+  for (let index = labels.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [labels[index], labels[swapIndex]] = [labels[swapIndex], labels[index]];
+  }
+  labels.forEach((label) => question.append(label));
+});
+
 romanToggle.addEventListener("click", () => {
   const romanVisible = romanToggle.getAttribute("aria-pressed") === "true";
   romanToggle.setAttribute("aria-pressed", String(!romanVisible));

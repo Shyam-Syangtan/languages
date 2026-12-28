@@ -55,6 +55,15 @@ const romanForms = {
   "आपका": "aapka", "आपकी": "aapki", "आपके": "aapke", "उसका": "uska", "उसकी": "uski", "उसके": "uske",
   "हमारा": "hamaara", "हमारी": "hamaari", "हमारे": "hamaare", "उनका": "unka", "उनकी": "unki", "उनके": "unke",
 };
+
+function shuffle(items) {
+  const shuffled = [...items];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
+  }
+  return shuffled;
+}
 const title = document.querySelector("#practice-title");
 const setLinks = document.querySelector("#practice-sets");
 const form = document.querySelector("#quiz-questions");
@@ -80,14 +89,18 @@ if (!setNumber) {
   const optionsFor = (row, index) => {
     const [sentence, roman, english, target, wrongOne, wrongTwo] = row;
     if (mode === 1) {
-      return { prompt: sentence.replace(target, "___"), romanPrompt: roman.replace(romanForms[target] || "", "___"), correct: target, choices: [target, wrongOne, wrongTwo].sort(() => Math.random() - 0.5) };
+      return { prompt: sentence.replace(target, "___"), romanPrompt: roman.replace(romanForms[target] || "", "___"), correct: target, choices: shuffle([target, wrongOne, wrongTwo]) };
     }
     if (mode === 2) {
       const choices = [sentence, sentence.replace(target, wrongOne), sentence.replace(target, wrongTwo)];
-      return { prompt: english, romanPrompt: "", correct: sentence, choices: choices.sort(() => Math.random() - 0.5), romanes: Object.fromEntries(choices.map((choice) => [choice, choice === sentence ? roman : ""]) ) };
+      const romanes = Object.fromEntries(choices.map((choice) => {
+        const choiceForm = [target, wrongOne, wrongTwo].find((form) => sentence.replace(target, form) === choice);
+        return [choice, roman.replace(romanForms[target] || "", romanForms[choiceForm] || "")];
+      }));
+      return { prompt: english, romanPrompt: roman, correct: sentence, choices: shuffle(choices), romanes };
     }
     const otherMeanings = [bank[(index + 1) % bank.length][2], bank[(index + 3) % bank.length][2]];
-    return { prompt: sentence, romanPrompt: roman, correct: english, choices: [english, ...otherMeanings].sort(() => Math.random() - 0.5) };
+    return { prompt: sentence, romanPrompt: roman, correct: english, choices: shuffle([english, ...otherMeanings]) };
   };
 
   bank.forEach((row, index) => {
@@ -102,7 +115,7 @@ if (!setNumber) {
     prompt.className = "question-prompt";
     prompt.id = `q${index + 1}-prompt`;
     prompt.textContent = `${index + 1}. ${question.prompt}`;
-    if (mode !== 2) {
+    if (question.romanPrompt) {
       const roman = document.createElement("span");
       roman.className = "pronunciation";
       roman.textContent = question.romanPrompt;
