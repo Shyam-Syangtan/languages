@@ -31,6 +31,29 @@
         </tbody>
       </table></div>
     </section>
+    <section class="vocabulary-section"><h2>Simple Examples</h2>
+      <div class="dialogue" aria-label="Simple present examples">
+        <p><span lang="hi">मैं चाय पीता हूँ।</span><br><span class="pronunciation">Main chai peeta hoon.</span><br><span>I drink tea. (male speaker)</span></p>
+        <p><span lang="hi">रीना किताब पढ़ती है।</span><br><span class="pronunciation">Reena kitaab padhti hai.</span><br><span>Reena reads a book.</span></p>
+        <p><span lang="hi">तुम हिंदी पढ़ते हो।</span><br><span class="pronunciation">Tum Hindi padhte ho.</span><br><span>You study Hindi. (informal, male speaker)</span></p>
+        <p><span lang="hi">हम बाज़ार जाते हैं।</span><br><span class="pronunciation">Ham baazaar jaate hain.</span><br><span>We go to the market.</span></p>
+      </div>
+    </section>
+    <section class="vocabulary-section" id="simple-present-practice">
+      <h2>Practice</h2>
+      <label for="exercise-type">Choose an exercise type:</label>
+      <select id="exercise-type">
+        <option value="fill">Fill in the blank</option>
+        <option value="translate">Translate into Hindi</option>
+      </select>
+      <p id="exercise-instruction">Type only the missing Hindi verb form.</p>
+      <p id="exercise-prompt" lang="hi" aria-live="polite"></p>
+      <label for="exercise-answer">Your answer (Hindi script)</label>
+      <input id="exercise-answer" type="text" autocomplete="off" lang="hi">
+      <button type="button" id="exercise-check">Check answer</button>
+      <button type="button" id="exercise-next">Next exercise</button>
+      <p id="exercise-feedback" aria-live="polite"></p>
+    </section>
     <section class="vocabulary-section"><h2>Morning Routine</h2><div class="dialogue" aria-label="Conversation about a morning routine">
       <p><strong>A:</strong> <span lang="hi">आप हर सुबह क्या करते हैं?</span><br><span class="pronunciation">Aap har subah kya karte hain?</span><br><span>What do you do every morning?</span></p>
       <p><strong>B:</strong> <span lang="hi">मैं सुबह चाय पीता हूँ और अख़बार पढ़ता हूँ।</span><br><span class="pronunciation">Main subah chai peeta hoon aur akhbaar padhta hoon.</span><br><span>I drink tea and read the newspaper in the morning.</span></p>
@@ -56,6 +79,7 @@
       <p><strong>B:</strong> <span lang="hi">मैं दाल, चावल और सब्ज़ी पकाता हूँ।</span><br><span class="pronunciation">Main daal, chaawal aur sabzi pakaata hoon.</span><br><span>I cook lentils, rice, and vegetables.</span></p>
     </div></section>
   </main>
+  <script src="../../assets/js/hindi-simple-present-practice.js"></script>
   <script src="../../assets/js/layout.js"></script>
 </body>
 </html>
