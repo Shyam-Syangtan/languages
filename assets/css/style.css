@@ -200,6 +200,11 @@ nav a.active {
   font-size: 1.1rem;
 }
 
+.lesson-table .pronunciation {
+  display: block;
+  margin-top: 0.15rem;
+}
+
 .phrase-list > div {
   margin: 1rem 0;
 }
