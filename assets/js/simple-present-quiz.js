@@ -1,5 +1,13 @@
 const quiz = document.querySelector("#simple-present-quiz");
 const quizResult = document.querySelector("#quiz-result");
+const romanToggle = document.querySelector("#roman-toggle");
+
+romanToggle.addEventListener("click", () => {
+  const romanVisible = romanToggle.getAttribute("aria-pressed") === "true";
+  romanToggle.setAttribute("aria-pressed", String(!romanVisible));
+  romanToggle.textContent = romanVisible ? "Show Roman" : "Hide Roman";
+  quiz.classList.toggle("hide-roman", romanVisible);
+});
 
 quiz.addEventListener("submit", (event) => {
   event.preventDefault();

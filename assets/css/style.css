@@ -209,6 +209,7 @@ nav a.active {
   margin: 1rem 0;
   padding: 0.9rem 1rem;
   border: 1px solid #e2ded7;
+  border-radius: 0.35rem;
   background: #fff;
 }
 
@@ -217,9 +218,35 @@ nav a.active {
   font-weight: 600;
 }
 
-.multiple-choice-list label {
+.multiple-choice-list {
+  width: min(100%, 42rem);
+  margin: 1rem auto;
+}
+
+.multiple-choice-list legend .pronunciation {
   display: block;
+  font-weight: 400;
+}
+
+.multiple-choice-list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
   margin: 0.55rem 0;
+  line-height: 1.45;
+}
+
+.multiple-choice-list label input {
+  flex: 0 0 auto;
+  margin-top: 0.35rem;
+}
+
+.choice-content {
+  display: block;
+}
+
+.multiple-choice-list.hide-roman .pronunciation {
+  display: none;
 }
 
 .multiple-choice-list button {
