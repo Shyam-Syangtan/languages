@@ -37,11 +37,78 @@ const lessonBanks = {
   ],
 };
 
+const additionalLessonBanks = {
+  be: {
+    2: [
+      ["सीमा डॉक्टर है।", "Seema doctor hai.", "Seema is a doctor.", "है", "हूँ", "हैं"],
+      ["मैं बहुत खुश हूँ।", "Main bahut khush hoon.", "I am very happy.", "हूँ", "है", "हो"],
+      ["तुम मेरे दोस्त हो।", "Tum mere dost ho.", "You are my friend. (informal)", "हो", "है", "हैं"],
+      ["आप आज व्यस्त हैं।", "Aap aaj vyast hain.", "You are busy today. (respectful)", "हैं", "हो", "है"],
+      ["यह कमरा साफ़ है।", "Yah kamra saaf hai.", "This room is clean.", "है", "हैं", "हूँ"],
+    ],
+    3: [
+      ["हम विद्यार्थी हैं।", "Ham vidyaarthi hain.", "We are students.", "हैं", "है", "हो"],
+      ["वह मेरी बहन है।", "Vah meri bahan hai.", "She is my sister.", "है", "हूँ", "हैं"],
+      ["तू बहुत दयालु है।", "Tu bahut dayalu hai.", "You are very kind. (very informal)", "है", "हो", "हैं"],
+      ["वे स्कूल में हैं।", "Ve school mein hain.", "They are at school.", "हैं", "है", "हूँ"],
+      ["ये आम मीठे हैं।", "Ye aam meethe hain.", "These mangoes are sweet.", "हैं", "हो", "है"],
+    ],
+  },
+  continuous: {
+    2: [
+      ["मैं चाय पी रहा हूँ।", "Main chaay pee raha hoon.", "I am drinking tea. (male speaker)", "रहा हूँ", "रही हूँ", "रहे हैं"],
+      ["सीमा गाना गा रही है।", "Seema gaana gaa rahi hai.", "Seema is singing a song.", "रही है", "रहा है", "रहे हैं"],
+      ["तुम दौड़ रहे हो।", "Tum daud rahe ho.", "You are running. (informal, male)", "रहे हो", "रहा है", "रही है"],
+      ["बच्चे हँस रहे हैं।", "Bachche hans rahe hain.", "The children are laughing.", "रहे हैं", "रहा है", "रही है"],
+      ["आप पत्र लिख रहे हैं।", "Aap patra likh rahe hain.", "You are writing a letter. (respectful, male)", "रहे हैं", "रहा है", "रही है"],
+    ],
+    3: [
+      ["मैं संगीत सुन रही हूँ।", "Main sangeet sun rahi hoon.", "I am listening to music. (female speaker)", "रही हूँ", "रहा हूँ", "रहे हैं"],
+      ["वह तस्वीर बना रहा है।", "Vah tasveer bana raha hai.", "He is drawing a picture.", "रहा है", "रही है", "रहे हैं"],
+      ["हम घर जा रहे हैं।", "Ham ghar ja rahe hain.", "We are going home.", "रहे हैं", "रहा है", "रही है"],
+      ["तुम पानी पी रही हो।", "Tum paani pee rahi ho.", "You are drinking water. (informal, female)", "रही हो", "रहा है", "रहे हो"],
+      ["लड़कियाँ नाच रही हैं।", "Ladkiyaan naach rahi hain.", "The girls are dancing.", "रही हैं", "रहा है", "रहे हैं"],
+    ],
+  },
+  simple: {
+    2: [
+      ["मैं रोज़ हिंदी पढ़ता हूँ।", "Main roz Hindi padhta hoon.", "I study Hindi every day. (male speaker)", "पढ़ता हूँ", "पढ़ती हूँ", "पढ़ते हैं"],
+      ["वह सुबह चाय पीती है।", "Vah subah chaay peeti hai.", "She drinks tea in the morning.", "पीती है", "पीता है", "पीते हैं"],
+      ["हम घर पर खाना खाते हैं।", "Ham ghar par khaana khaate hain.", "We eat at home.", "खाते हैं", "खाता है", "खाती है"],
+      ["तुम तेज़ दौड़ते हो।", "Tum tez daudte ho.", "You run fast. (informal, male)", "दौड़ते हो", "दौड़ता है", "दौड़ती हो"],
+      ["रीना किताबें पढ़ती है।", "Reena kitaaben padhti hai.", "Reena reads books.", "पढ़ती है", "पढ़ता है", "पढ़ते हैं"],
+    ],
+    3: [
+      ["मैं हर दिन काम करता हूँ।", "Main har din kaam karta hoon.", "I work every day. (male speaker)", "करता हूँ", "करती हूँ", "करते हैं"],
+      ["वह स्कूल जाती है।", "Vah school jaati hai.", "She goes to school.", "जाती है", "जाता है", "जाते हैं"],
+      ["वे क्रिकेट खेलते हैं।", "Ve cricket khelte hain.", "They play cricket.", "खेलते हैं", "खेलता है", "खेलती है"],
+      ["आप जल्दी उठते हैं।", "Aap jaldi uthte hain.", "You get up early. (respectful, male)", "उठते हैं", "उठता है", "उठती हैं"],
+      ["सीमा खाना बनाती है।", "Seema khaana banaati hai.", "Seema cooks food.", "बनाती है", "बनाता है", "बनाते हैं"],
+    ],
+  },
+  possessive: {
+    2: [
+      ["यह मेरी कुर्सी है।", "Yah meri kursi hai.", "This is my chair.", "मेरी", "मेरा", "मेरे"],
+      ["यह तुम्हारा कमरा है।", "Yah tumhaara kamra hai.", "This is your room. (informal)", "तुम्हारा", "तुम्हारी", "तुम्हारे"],
+      ["ये हमारे कपड़े हैं।", "Ye hamaare kapde hain.", "These are our clothes.", "हमारे", "हमारा", "हमारी"],
+      ["यह उसकी कार है।", "Yah uski car hai.", "This is his or her car.", "उसकी", "उसका", "उसके"],
+      ["यह आपका बैग है।", "Yah aapka bag hai.", "This is your bag. (respectful)", "आपका", "आपकी", "आपके"],
+    ],
+    3: [
+      ["ये मेरी चाबियाँ हैं।", "Ye meri chaabiyaan hain.", "These are my keys.", "मेरी", "मेरा", "मेरे"],
+      ["यह उनका घर है।", "Yah unka ghar hai.", "This is their house.", "उनका", "उनकी", "उनके"],
+      ["ये तुम्हारे जूते हैं।", "Ye tumhaare joote hain.", "These are your shoes. (informal)", "तुम्हारे", "तुम्हारा", "तुम्हारी"],
+      ["यह हमारी मेज़ है।", "Yah hamaari mez hai.", "This is our table.", "हमारी", "हमारा", "हमारे"],
+      ["यह उसकी किताब है।", "Yah uski kitaab hai.", "This is his or her book.", "उसकी", "उसका", "उसके"],
+    ],
+  },
+};
+
 const params = new URLSearchParams(window.location.search);
 const lessonKey = params.get("lesson") || "be";
 const setNumber = params.get("set");
 const bank = lessonBanks[lessonKey] || lessonBanks.be;
-const lessonNames = { be: "Verb To Be", continuous: "Present Continuous", possessive: "Possessive Adjectives" };
+const lessonNames = { be: "Verb To Be", continuous: "Present Continuous", possessive: "Possessive Adjectives", simple: "Simple Present" };
 const setInstructions = {
   1: "Choose the correct form to complete each sentence.",
   2: "Choose the Hindi sentence that matches the English meaning.",
@@ -49,7 +116,8 @@ const setInstructions = {
 };
 const romanForms = {
   "हूँ": "hoon", "हैं": "hain", "है": "hai", "हो": "ho",
-  "रहा हूँ": "raha hoon", "रहा है": "raha hai", "रही हूँ": "rahi hoon", "रही है": "rahi hai", "रही हैं": "rahi hain", "रहे हैं": "rahe hain", "रहे हो": "rahe ho",
+  "रहा हूँ": "raha hoon", "रही हूँ": "rahi hoon", "रहा है": "raha hai", "रही है": "rahi hai", "रही हैं": "rahi hain", "रहे हैं": "rahe hain", "रहे हो": "rahe ho", "रही हो": "rahi ho",
+  "पढ़ता हूँ": "padhta hoon", "पढ़ती हूँ": "padhti hoon", "पढ़ते हैं": "padhte hain", "पीती है": "peeti hai", "पीता है": "peeta hai", "पीते हैं": "peete hain", "खाते हैं": "khaate hain", "खाता है": "khaata hai", "खाती है": "khaati hai", "दौड़ते हो": "daudte ho", "दौड़ता है": "daudta hai", "दौड़ती हो": "daudti ho", "पढ़ती है": "padhti hai", "पढ़ता है": "padhta hai", "करता हूँ": "karta hoon", "करती हूँ": "karti hoon", "करते हैं": "karte hain", "जाती है": "jaati hai", "जाता है": "jaata hai", "जाते हैं": "jaate hain", "खेलते हैं": "khelte hain", "खेलता है": "khelta hai", "खेलती है": "khelti hai", "उठते हैं": "uthte hain", "उठता है": "uthta hai", "उठती हैं": "uthti hain", "बनाती है": "banaati hai", "बनाता है": "banaata hai", "बनाते हैं": "banaate hain",
   "मेरा": "mera", "मेरी": "meri", "मेरे": "mere", "तेरा": "tera", "तेरी": "teri", "तेरे": "tere",
   "तुम्हारा": "tumhaara", "तुम्हारी": "tumhaari", "तुम्हारे": "tumhaare",
   "आपका": "aapka", "आपकी": "aapki", "आपके": "aapke", "उसका": "uska", "उसकी": "uski", "उसके": "uske",
@@ -73,7 +141,7 @@ const backLink = document.querySelector("#practice-back");
 const setLink = `lesson-practice.html?lesson=${encodeURIComponent(lessonKey)}&set=`;
 
 title.textContent = `${lessonNames[lessonKey] || lessonNames.be} Practice`;
-backLink.href = lessonKey === "be" ? "verb-to-be.html" : lessonKey === "continuous" ? "present-continuous.html" : "possessive-adjective.html";
+backLink.href = lessonKey === "be" ? "verb-to-be.html" : lessonKey === "continuous" ? "present-continuous.html" : lessonKey === "simple" ? "simple-present-practice.html" : "possessive-adjective.html";
 
 if (!setNumber) {
   setLinks.querySelectorAll("[data-set]").forEach((link) => {
@@ -82,15 +150,14 @@ if (!setNumber) {
 } else {
   setLinks.classList.add("is-hidden");
   romanToggle.classList.remove("is-hidden");
-  const mode = Number(setNumber);
+  const selectedSet = ["1", "2", "3"].includes(setNumber) ? setNumber : "1";
+  const questionsForSet = selectedSet === "1" ? bank : (additionalLessonBanks[lessonKey]?.[selectedSet] || bank);
+  const mode = Number(selectedSet);
   instruction.textContent = setInstructions[mode] || setInstructions[1];
-  title.textContent = `${lessonNames[lessonKey] || lessonNames.be}: Set ${mode}`;
+  title.textContent = `${lessonNames[lessonKey] || lessonNames.be}: Set ${selectedSet}`;
 
   const optionsFor = (row, index) => {
     const [sentence, roman, english, target, wrongOne, wrongTwo] = row;
-    if (mode === 1) {
-      return { prompt: sentence.replace(target, "___"), romanPrompt: roman.replace(romanForms[target] || "", "___"), correct: target, choices: shuffle([target, wrongOne, wrongTwo]) };
-    }
     if (mode === 2) {
       const choices = [sentence, sentence.replace(target, wrongOne), sentence.replace(target, wrongTwo)];
       const romanes = Object.fromEntries(choices.map((choice) => {
@@ -99,11 +166,14 @@ if (!setNumber) {
       }));
       return { prompt: english, romanPrompt: roman, correct: sentence, choices: shuffle(choices), romanes };
     }
-    const otherMeanings = [bank[(index + 1) % bank.length][2], bank[(index + 3) % bank.length][2]];
-    return { prompt: sentence, romanPrompt: roman, correct: english, choices: shuffle([english, ...otherMeanings]) };
+    if (mode === 3) {
+      const otherMeanings = [questionsForSet[(index + 1) % questionsForSet.length][2], questionsForSet[(index + 3) % questionsForSet.length][2]];
+      return { prompt: sentence, romanPrompt: roman, correct: english, choices: shuffle([english, ...otherMeanings]) };
+    }
+    return { prompt: sentence.replace(target, "___"), romanPrompt: roman.replace(romanForms[target] || "", "___"), correct: target, choices: shuffle([target, wrongOne, wrongTwo]) };
   };
 
-  bank.forEach((row, index) => {
+  questionsForSet.forEach((row, index) => {
     const question = optionsFor(row, index);
     const group = document.createElement("div");
     group.className = "multiple-choice-question";
