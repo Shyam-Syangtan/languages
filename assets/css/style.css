@@ -219,8 +219,8 @@ nav a.active {
 }
 
 .multiple-choice-list {
-  width: min(100%, 42rem);
-  margin: 1rem auto;
+  width: 100%;
+  margin: 1rem 0;
 }
 
 .multiple-choice-list legend .pronunciation {
@@ -243,6 +243,11 @@ nav a.active {
 
 .choice-content {
   display: block;
+}
+
+.multiple-choice-list .choice-content .pronunciation {
+  display: block;
+  margin-top: 0.1rem;
 }
 
 .multiple-choice-list.hide-roman .pronunciation {
