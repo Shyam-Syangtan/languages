@@ -173,6 +173,33 @@ nav a.active {
   font-size: 1.35rem;
 }
 
+.lesson-table-wrap {
+  overflow-x: auto;
+}
+
+.lesson-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.lesson-table th,
+.lesson-table td {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #e2ded7;
+  text-align: left;
+  vertical-align: top;
+}
+
+.lesson-table th {
+  background: #eeefed;
+  font-weight: 700;
+}
+
+.lesson-table [lang="hi"] {
+  font-size: 1.1rem;
+}
+
 .phrase-list > div {
   margin: 1rem 0;
 }
