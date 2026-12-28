@@ -49,7 +49,7 @@ const setInstructions = {
 };
 const romanForms = {
   "हूँ": "hoon", "हैं": "hain", "है": "hai", "हो": "ho",
-  "रहा हूँ": "raha hoon", "रही है": "rahi hai", "रहे हैं": "rahe hain", "रहे हो": "rahe ho",
+  "रहा हूँ": "raha hoon", "रहा है": "raha hai", "रही हूँ": "rahi hoon", "रही है": "rahi hai", "रही हैं": "rahi hain", "रहे हैं": "rahe hain", "रहे हो": "rahe ho",
   "मेरा": "mera", "मेरी": "meri", "मेरे": "mere", "तेरा": "tera", "तेरी": "teri", "तेरे": "tere",
   "तुम्हारा": "tumhaara", "तुम्हारी": "tumhaari", "तुम्हारे": "tumhaare",
   "आपका": "aapka", "आपकी": "aapki", "आपके": "aapke", "उसका": "uska", "उसकी": "uski", "उसके": "uske",
@@ -102,7 +102,7 @@ if (!setNumber) {
     prompt.className = "question-prompt";
     prompt.id = `q${index + 1}-prompt`;
     prompt.textContent = `${index + 1}. ${question.prompt}`;
-    if (mode !== 2 && mode !== 1) {
+    if (mode !== 2) {
       const roman = document.createElement("span");
       roman.className = "pronunciation";
       roman.textContent = question.romanPrompt;
@@ -121,10 +121,11 @@ if (!setNumber) {
       script.textContent = choice;
       if (mode !== 3) script.lang = "hi";
       content.append(script);
-      if (mode === 2 && question.romanes[choice]) {
+      const romanText = mode === 1 ? romanForms[choice] : mode === 2 ? question.romanes[choice] : "";
+      if (romanText) {
         const roman = document.createElement("span");
         roman.className = "pronunciation";
-        roman.textContent = question.romanes[choice];
+        roman.textContent = romanText;
         content.append(roman);
       }
       label.append(radio, content);
